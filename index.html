@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Catering System - Login/Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <h2>🍽 Catering Reservation System</h2>
+
+    <!-- Register Form -->
+    <div id="register-box">
+      <h3>Register</h3>
+      <input type="email" id="reg-email" placeholder="Email">
+      <input type="password" id="reg-password" placeholder="Password">
+      <select id="reg-role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button id="register-btn">Register</button>
+    </div>
+
+    <!-- Login Form -->
+    <div id="login-box">
+      <h3>Login</h3>
+      <input type="email" id="login-email" placeholder="Email">
+      <input type="password" id="login-password" placeholder="Password">
+      <button id="login-btn">Login</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <!-- Firebase & Script -->
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

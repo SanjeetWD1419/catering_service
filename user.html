@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard - Catering System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h2>👤 User Dashboard</h2>
+    <button id="logout-btn">Logout</button>
+
+    <!-- Product List -->
+    <div class="section">
+      <h3>🍴 Available Products</h3>
+      <div id="products-list"></div>
+    </div>
+
+    <!-- My Orders -->
+    <div class="section">
+      <h3>📦 My Orders</h3>
+      <div id="my-orders"></div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="user.js"></script>
+</body>
+</html>

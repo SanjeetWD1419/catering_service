@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Catering System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h2>👨‍🍳 Admin Dashboard</h2>
+    <button id="logout-btn">Logout</button>
+
+    <!-- Product Upload -->
+    <div class="section">
+      <h3>Add New Product</h3>
+      <input type="text" id="product-name" placeholder="Product Name">
+      <input type="number" id="product-price" placeholder="Price">
+      <textarea id="product-desc" placeholder="Description"></textarea>
+      <button id="add-product-btn">Add Product</button>
+      <p id="admin-message"></p>
+    </div>
+
+    <!-- Orders -->
+    <div class="section">
+      <h3>📦 Orders</h3>
+      <div id="orders-list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
